@@ -3,6 +3,7 @@ Code that's not part of any other project but may eventually be reused.
 
 * **loadImage256.bas** - Loads an 8-bit image with proper palette adjustments and returns a handle. Can be used with 32-bit images as long as they contain 256 colors max (errors otherwise).
 * **bouncingBalls.bas** - Pseudo physics engine with rubber balls that can be dropped with a mouse click and that interact with each other. A "boing" sound file is embedded in the code and is dumped to disk at startup.
+* **christmasOrnament.bas** - A rotating golden glitter Christmas ornament lit by a draggable light: only the glitter the light reaches is revealed, flakes flash glares as the ball turns, and "Merry Christmas" fades in. Runs in QB64 and QBJS (QBJS uses Google web fonts; QB64 writes the title in glitter with the built-in font).
 * **circleLoading.bas** - Simple animation of a circle rotating to be used as a "loading" screen indicator.
 * **cmdline.bas** contains two functions to return command line named parameters.
 * **conway.bas** - Conway's game of life - uses too much CPU, needs optimizing.
