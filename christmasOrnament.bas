@@ -74,10 +74,10 @@ UpdateLight
 
 ' web fonts (Google Fonts, OFL license) - QBJS only.
 ' QB64 skips this block, so webFonts stays 0 there.
-$If JAVASCRIPT Then
-    fnt = await QB.func__LoadFont("https://raw.githubusercontent.com/google/fonts/main/ofl/greatvibes/GreatVibes-Regular.ttf", 96);
-    fntHint = await QB.func__LoadFont("https://raw.githubusercontent.com/google/fonts/main/ofl/lato/Lato-Regular.ttf", 14);
-    webFonts = 1;
+$If WEB Then
+    fnt = _LoadFont("https://raw.githubusercontent.com/google/fonts/main/ofl/greatvibes/GreatVibes-Regular.ttf", 96)
+    fntHint = _LoadFont("https://raw.githubusercontent.com/google/fonts/main/ofl/lato/Lato-Regular.ttf", 14)
+    webFonts = 1
 $End If
 
 BuildParticles
