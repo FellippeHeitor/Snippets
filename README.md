@@ -6,6 +6,7 @@ Code that's not part of any other project but may eventually be reused.
 * **christmasOrnament.bas** - A rotating golden glitter Christmas ornament lit by a draggable light: only the glitter the light reaches is revealed, flakes flash glares as the ball turns, and "Merry Christmas" fades in. Runs in QB64 and QBJS (QBJS uses Google web fonts; QB64 writes the title in glitter with the built-in font).
 * **circleLoading.bas** - Simple animation of a circle rotating to be used as a "loading" screen indicator.
 * **cmdline.bas** contains two functions to return command line named parameters.
+* **connectDots.bas** - Puzzle game: drag to connect the dots of the same color without crossing lines, in 12 levels with a hint button. Mouse or touch, runs in QB64 and QBJS. [Play online](https://qbjs.org/?mode=auto&src=https://raw.githubusercontent.com/FellippeHeitor/Snippets/master/connectDots.bas).
 * **conway.bas** - Conway's game of life - uses too much CPU, needs optimizing.
 * **dithering.bas** - Loads an image and dithers it down to the amount of colors selected.
 * **drawGen.bas** - Generates DRAW command strings by allowing you to draw with the mouse, pick colors, close shapes and paint. More details at http://www.qb64.net/forum/index.php?topic=14253.msg123332#msg123332 
